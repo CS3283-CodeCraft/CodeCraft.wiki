@@ -8,7 +8,9 @@
 ## Sign up
 
 ### Request
-`GET https://snapcloud.miosoft.com/miocon/app/login?_app=SnapCloudSignUp&Username={{username}}&Email={{encoded email}}`
+```
+GET https://snapcloud.miosoft.com/miocon/app/login?_app=SnapCloudSignUp&Username={{username}}&Email={{encoded email}}
+```
 
 ### Response
 ``
