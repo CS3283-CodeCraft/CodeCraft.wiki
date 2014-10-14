@@ -13,4 +13,4 @@ GET https://snapcloud.miosoft.com/miocon/app/login?_app=SnapCloudSignUp&Username
 ```
 
 ### Response
-``
+`ERROR: User name taken`
