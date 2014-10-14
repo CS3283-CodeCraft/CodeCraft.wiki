@@ -1,3 +1,12 @@
+## Summary
+
+- When user logged in, an api call will return the login API information and user will make another login API call based on that info.
+- When user is performing an action that requires communication between local and remote, a connect API is firstly called to establish connection between user and server. Server will return all available API calls information for that user.
+- These API info will be stored locally
+- Project information is transmitted via XML source code.
+- Meta information (such as user id and hashed password) is transmitted via form-data
+
+
 ## Authentication
 
 ### Connect
@@ -16,7 +25,7 @@ GET https://snapcloud.miosoft.com/miocon/app/login?_app=SnapCloud
 ```
 **Response**
 ```
-Service=login&Parameters=Username,Password&Method=Post&Note=&URL=https:%2F%2Fsnapcloud.miosoft.com%2Fmiocon%2Fapp%2F{{ identifier }}
+Service=login&Parameters=Username,Password&Method=Post&Note=&URL=https://snapcloud.miosoft.com/miocon/app/{{ identifier }}
 ```
 ### Login
 After connect is called, the server will return an encoded URL with unique identifier for this call
